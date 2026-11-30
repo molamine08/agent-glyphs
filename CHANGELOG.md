@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-30 — Iconify 2.2.564
+
+- 310 sets, 612,670 icons
+- new libraries: esoteric, kineticons, kubai-duotone, kubai-line
+
 ## 2026-11-28 — Iconify 2.2.563
 
 - 306 sets, 600,614 icons
