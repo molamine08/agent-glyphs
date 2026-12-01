@@ -65,10 +65,14 @@
   [
    "x-svg-autocrop",
    null
+  ],
+  [
+   "x-designhub",
+   null
   ]
  ],
- "sets": 310,
- "icons": 612963,
+ "sets": 311,
+ "icons": 613125,
  "vision": "66221d9ac831",
  "labels": [
   5,
