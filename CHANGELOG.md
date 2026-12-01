@@ -3,6 +3,10 @@
 ## 2026-12-01 — Iconify 2.2.565
 
 - 311 sets, 613,125 icons
+
+## 2026-12-01 — Iconify 2.2.565
+
+- 311 sets, 613,125 icons
 - new libraries: x-designhub
 
 ## 2026-12-01 — Iconify 2.2.565
