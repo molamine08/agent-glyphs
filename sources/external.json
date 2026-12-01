@@ -222,5 +222,19 @@
   "approved": true,
   "auto": true,
   "found": "2026-11-18"
+ },
+ {
+  "prefix": "x-designhub",
+  "name": "DesignHub",
+  "repo": "yakew7/DesignHub",
+  "folder": "lib/social/__snapshots__",
+  "license": "MIT",
+  "license_url": "https://github.com/yakew7/DesignHub/blob/HEAD/LICENSE",
+  "stars": 61,
+  "svgs": 162,
+  "description": "Open-source, local-first design & brand toolkit. Build a brand once, then get logo variants, mockups, social assets, a brand book PDF and design tokens. Plus fonts, colors, icons, SVG & accessibility ",
+  "approved": true,
+  "auto": true,
+  "found": "2026-12-01"
  }
 ]
