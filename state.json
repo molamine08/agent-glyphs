@@ -1,6 +1,6 @@
 {
  "iconify_version": "2.2.565",
- "built": "2026-12-01",
+ "built": "2026-12-03",
  "external": [
   [
    "x-svgl",
@@ -69,10 +69,14 @@
   [
    "x-designhub",
    null
+  ],
+  [
+   "x-blade-heroicons",
+   null
   ]
  ],
- "sets": 311,
- "icons": 613125,
+ "sets": 312,
+ "icons": 614532,
  "vision": "5632ec22b822",
  "labels": [
   5,

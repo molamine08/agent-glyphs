@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 — Iconify 2.2.565
+
+- 312 sets, 614,532 icons
+- new libraries: x-blade-heroicons
+
 ## 2026-12-01 — Iconify 2.2.565
 
 - 311 sets, 613,125 icons
