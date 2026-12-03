@@ -236,5 +236,19 @@
   "approved": true,
   "auto": true,
   "found": "2026-12-01"
+ },
+ {
+  "prefix": "x-blade-heroicons",
+  "name": "blade-heroicons",
+  "repo": "driesvints/blade-heroicons",
+  "folder": "resources/svg",
+  "license": "MIT",
+  "license_url": "https://github.com/driesvints/blade-heroicons/blob/HEAD/LICENSE",
+  "stars": 640,
+  "svgs": 1288,
+  "description": "A package to easily make use of Heroicons in your Laravel Blade views.",
+  "approved": true,
+  "auto": true,
+  "found": "2026-12-03"
  }
 ]
