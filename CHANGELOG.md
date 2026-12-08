@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Iconify 2.2.567
+
+- 312 sets, 615,355 icons
+- new libraries: x-chromicons
+
 ## 2026-12-07 — Iconify 2.2.567
 
 - 311 sets, 614,917 icons
