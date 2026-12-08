@@ -250,5 +250,19 @@
   "approved": true,
   "auto": true,
   "found": "2026-12-03"
+ },
+ {
+  "prefix": "x-chromicons",
+  "name": "chromicons",
+  "repo": "lifeomic/chromicons",
+  "folder": "src/raw/lined",
+  "license": "MIT",
+  "license_url": "https://github.com/lifeomic/chromicons/blob/HEAD/LICENSE",
+  "stars": 60,
+  "svgs": 438,
+  "description": "Handcrafted open source icons from LifeOmic",
+  "approved": true,
+  "auto": true,
+  "found": "2026-12-08"
  }
 ]
