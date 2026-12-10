@@ -1,6 +1,6 @@
 {
- "iconify_version": "2.2.567",
- "built": "2026-12-08",
+ "iconify_version": "2.2.568",
+ "built": "2026-12-10",
  "external": [
   [
    "x-svgl",
@@ -80,7 +80,7 @@
   ]
  ],
  "sets": 312,
- "icons": 615355,
+ "icons": 616626,
  "vision": "55ea1b48f8cc",
  "labels": [
   5,

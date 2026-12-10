@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Iconify 2.2.568
+
+- 312 sets, 616,626 icons
+
 ## 2026-12-08 — Iconify 2.2.567
 
 - 312 sets, 615,355 icons
