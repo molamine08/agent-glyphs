@@ -264,5 +264,19 @@
   "approved": true,
   "auto": true,
   "found": "2026-12-08"
+ },
+ {
+  "prefix": "x-hairline-icons",
+  "name": "hairline-icons",
+  "repo": "Hairline-UI/hairline-icons",
+  "folder": "svg/16",
+  "license": "MIT",
+  "license_url": "https://github.com/Hairline-UI/hairline-icons/blob/HEAD/LICENSE",
+  "stars": 60,
+  "svgs": 2400,
+  "description": "640 free React icons in Outline and Solid, drawn for 16 and 20 px so they stay sharp on everyday screens. Every icon fills in when selected. MIT.",
+  "approved": true,
+  "auto": true,
+  "found": "2026-12-11"
  }
 ]
