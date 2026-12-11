@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-11 — Iconify 2.2.568
+
+- 313 sets, 619,032 icons
+- new libraries: x-hairline-icons
+
 ## 2026-12-10 — Iconify 2.2.568
 
 - 312 sets, 616,626 icons
