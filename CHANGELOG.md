@@ -4,6 +4,10 @@
 
 - 313 sets, 620,264 icons
 
+## 2026-12-13 — Iconify 2.2.569
+
+- 313 sets, 620,264 icons
+
 ## 2026-12-11 — Iconify 2.2.568
 
 - 313 sets, 619,032 icons
