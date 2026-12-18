@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18 — Iconify 2.2.571
+
+- 316 sets, 636,448 icons
+- new libraries: biskit, nodo, pikaicons
+
 ## 2026-12-16 — Iconify 2.2.570
 
 - 313 sets, 628,564 icons
