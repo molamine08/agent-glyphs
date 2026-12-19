@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 — Iconify 2.2.572
+
+- 320 sets, 650,939 icons
+- new libraries: fmicon, fmicon-color, qingicon, siunta
+
 ## 2026-12-18 — Iconify 2.2.571
 
 - 316 sets, 636,448 icons
