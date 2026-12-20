@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20 — Iconify 2.2.572
+
+- 321 sets, 651,040 icons
+- new libraries: x-sb
+
 ## 2026-12-19 — Iconify 2.2.572
 
 - 320 sets, 650,939 icons

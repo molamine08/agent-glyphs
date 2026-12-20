@@ -1,6 +1,6 @@
 {
  "iconify_version": "2.2.572",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "external": [
   [
    "x-svgl",
@@ -81,10 +81,14 @@
   [
    "x-hairline-icons",
    null
+  ],
+  [
+   "x-sb",
+   null
   ]
  ],
- "sets": 320,
- "icons": 650939,
+ "sets": 321,
+ "icons": 651040,
  "vision": "644fd11fb312",
  "labels": [
   5,
