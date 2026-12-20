@@ -278,5 +278,19 @@
   "approved": true,
   "auto": true,
   "found": "2026-12-11"
+ },
+ {
+  "prefix": "x-sb",
+  "name": "sb",
+  "repo": "jaywcjlove/sb",
+  "folder": "progressed",
+  "license": "MIT",
+  "license_url": "https://github.com/jaywcjlove/sb/blob/HEAD/LICENSE",
+  "stars": 112,
+  "svgs": 101,
+  "description": " SVG badges to display",
+  "approved": true,
+  "auto": true,
+  "found": "2026-12-20"
  }
 ]
