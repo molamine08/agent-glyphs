@@ -292,5 +292,19 @@
   "approved": true,
   "auto": true,
   "found": "2026-12-20"
+ },
+ {
+  "prefix": "x-vnlogos",
+  "name": "vnlogos",
+  "repo": "RinNguyens/vnlogos",
+  "folder": "logos/tech",
+  "license": "MIT",
+  "license_url": "https://github.com/RinNguyens/vnlogos/blob/HEAD/LICENSE",
+  "stars": 290,
+  "svgs": 5421,
+  "description": "Vietnam logo and icon library: Vietnamese bank and brand logos, dishes and line icons of its provinces, plus tech and Web3 logos. SVG and PNG, React, Vue, Svelte, Swift, Android, Python, CLI and MCP s",
+  "approved": true,
+  "auto": true,
+  "found": "2026-12-27"
  }
 ]
