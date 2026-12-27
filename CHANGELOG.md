@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27 — Iconify 2.2.573
+
+- 322 sets, 659,548 icons
+- new libraries: x-vnlogos
+
 ## 2026-12-22 — Iconify 2.2.573
 
 - 321 sets, 654,129 icons
