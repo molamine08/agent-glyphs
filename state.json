@@ -1,6 +1,6 @@
 {
  "iconify_version": "2.2.574",
- "built": "2026-12-28",
+ "built": "2026-12-30",
  "external": [
   [
    "x-svgl",
@@ -89,10 +89,18 @@
   [
    "x-vnlogos",
    null
+  ],
+  [
+   "x-flowbite-icons",
+   null
+  ],
+  [
+   "x-country-flag-icons",
+   null
   ]
  ],
- "sets": 322,
- "icons": 661079,
+ "sets": 324,
+ "icons": 661531,
  "vision": "08ae31082b8f",
  "labels": [
   5,

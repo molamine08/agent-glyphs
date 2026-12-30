@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-30 — Iconify 2.2.574
+
+- 324 sets, 661,531 icons
+- new libraries: x-country-flag-icons, x-flowbite-icons
+
 ## 2026-12-28 — Iconify 2.2.574
 
 - 322 sets, 661,079 icons
