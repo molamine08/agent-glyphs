@@ -306,5 +306,33 @@
   "approved": true,
   "auto": true,
   "found": "2026-12-27"
+ },
+ {
+  "prefix": "x-flowbite-icons",
+  "name": "flowbite-icons",
+  "repo": "bergside/flowbite-icons",
+  "folder": "src/outline/general",
+  "license": "MIT",
+  "license_url": "https://github.com/bergside/flowbite-icons/blob/HEAD/LICENSE",
+  "stars": 240,
+  "svgs": 176,
+  "description": "Free and open-source collection of SVG icons built for Flowbite and Tailwind CSS",
+  "approved": true,
+  "auto": true,
+  "found": "2026-12-30"
+ },
+ {
+  "prefix": "x-country-flag-icons",
+  "name": "country-flag-icons",
+  "repo": "catamphetamine/country-flag-icons",
+  "folder": "flags/3x2",
+  "license": "MIT",
+  "license_url": "https://github.com/catamphetamine/country-flag-icons/blob/HEAD/LICENSE",
+  "stars": 177,
+  "svgs": 265,
+  "description": "Vector (*.svg) country flag icons in 3x2 aspect ratio",
+  "approved": true,
+  "auto": true,
+  "found": "2026-12-30"
  }
 ]
